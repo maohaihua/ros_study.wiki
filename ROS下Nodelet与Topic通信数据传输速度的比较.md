@@ -54,7 +54,8 @@ $ vi imageSpeedPub.cpp
 
 using namespace std;
 
-int main(int argc, char** argv) {
+int main(int argc, char** argv) 
+{
         //节点初始化
         ros::init(argc, argv, "image_publisher");
         ros::NodeHandle nh;
@@ -106,7 +107,8 @@ $ vi imageSpeedSub.cpp
 #include <cv_bridge/cv_bridge.h>
 
 //回调函数
-void imageCallback(const sensor_msgs::ImageConstPtr& msg) {
+void imageCallback(const sensor_msgs::ImageConstPtr& msg) 
+{
         //在窗口显示接收到的图片并输出时间戳
         try {
                 cv::imshow("view", cv_bridge::toCvShare(msg, "bgr8")->image);
@@ -117,7 +119,8 @@ void imageCallback(const sensor_msgs::ImageConstPtr& msg) {
         }
 }
 
-int main(int argc, char **argv) {
+int main(int argc, char **argv) 
+{
         //节点初始化
         ros::init(argc, argv, "image_listener");
         ros::NodeHandle nh;
@@ -198,8 +201,10 @@ $ vi imageNodeletPublisher.cpp
 
 using namespace std;
 
-namespace transport_speed_test {
-        class imageNodeletPublisher : public nodelet::Nodelet {
+namespace transport_speed_test 
+{
+        class imageNodeletPublisher : public nodelet::Nodelet 
+        {
                 public:
                         imageNodeletPublisher() {}
                 private:
