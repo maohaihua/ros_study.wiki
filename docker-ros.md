@@ -21,12 +21,19 @@ https://docs.docker.com/install/linux/docker-ce/ubuntu/
 docker常用命令
 
 docker load -i  ./xxx.tar ： 将tar包导入为本地镜像
+
 docker ps	：列出所有正在运行的容器
+
 docker image ls		：列出所有的镜像
+
 docker start <name>	：启动容器
+
 docker stop <name>	：暂停容器
+
 docker rm <name>	：删除容器
+
 docker  run -it <name>	：启动容器
+
 
 Install using the repository
 
