@@ -18,6 +18,8 @@ https://blog.csdn.net/xihuanzhi1854/article/details/81673196
 
 https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
+https://forums.docker.com/t/communication-between-containers-and-wider-world/24295/7
+
 docker常用命令
 
 docker load -i  ./xxx.tar ： 将tar包导入为本地镜像
