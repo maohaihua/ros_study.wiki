@@ -27,3 +27,13 @@ https://blog.csdn.net/cjw_soledad/article/details/78886117
 https://www.cnblogs.com/feiquan/archive/2018/03/04/8506283.html
 
 https://www.cnblogs.com/wlzy/p/8695226.html
+
+https://answers.ros.org/question/206805/adding-range_sensor_layer-to-layered-costmap-for-global-planning/
+
+http://www.cnblogs.com/yebo92/p/5607128.html
+
+https://answers.ros.org/question/243815/range_sensor_layer-error/
+
+https://blog.csdn.net/xiekaikaibing/article/details/80096033
+
+https://blog.csdn.net/u013158492/article/category/2308493
